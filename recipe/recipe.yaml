@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mapbox-vector-tile
-  version: "2.2.0"
+  version: "2.3.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,12 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 9fbf2e94890429ccdaf8e047019dccadd9deb03f5b2ae9b5c5561d27a20a0eb3
-  patches:
-    - relax-protobuf-upper-bound.patch
+  sha256: c2e2dddcece2df0b65922971b4afcc98fda55d29712618f91cce2d528c7a74dd
 
 build:
-  number: 2
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
