@@ -11,8 +11,6 @@ package:
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
   sha256: c2e2dddcece2df0b65922971b4afcc98fda55d29712618f91cce2d528c7a74dd
-  patches:
-    - relax-protobuf-upper-bound.patch
 
 build:
   number: 0
